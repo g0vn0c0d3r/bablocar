@@ -24,7 +24,7 @@
 
 ## Быстрый переход
 
-- [Анализ конкурентов](roadmap/01-research/README.md#stage-1-1) и [законодательные ограничения](roadmap/01-research/README.md#stage-1-2)
+- [Анализ конкурентов](roadmap/01-research/README.md#stage-1-1) · [План исследования](roadmap/01-research/01-competitors/README.md) · [Законодательные ограничения](roadmap/01-research/README.md#stage-1-2)
 - [CJM — путь клиента и варианты решения](roadmap/01-research/README.md#stage-1-3)
 - [Оценка автомобиля](roadmap/01-research/README.md#stage-1-5), [проверка заёмщика](roadmap/01-research/README.md#stage-1-6) и [оформление сделки](roadmap/01-research/README.md#stage-1-7)
 - [Просрочка](roadmap/01-research/README.md#stage-1-9) и [взыскание](roadmap/01-research/README.md#stage-1-10)
