@@ -24,6 +24,8 @@
 
 ## Быстрый переход
 
+**[Переменные финансовой модели](roadmap/01-research/variables.md)** — что уже предполагаем, какие цифры нужно узнать и где они понадобятся.
+
 - [Анализ конкурентов](roadmap/01-research/README.md#stage-1-1) · [План исследования](roadmap/01-research/01-competitors/README.md) · [Законодательные ограничения](roadmap/01-research/README.md#stage-1-2)
 - [CJM — путь клиента и варианты решения](roadmap/01-research/README.md#stage-1-3)
 - [Оценка автомобиля](roadmap/01-research/README.md#stage-1-5), [проверка заёмщика](roadmap/01-research/README.md#stage-1-6) и [оформление сделки](roadmap/01-research/README.md#stage-1-7)
